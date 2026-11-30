@@ -7,7 +7,7 @@ consulting:
     plate: dark
     role: Senior Software Engineer, Full-stack
     engagement: Contract
-    dates: June 2025 – Present
+    dates: June 2026 – Present
     location: United States
     desc: Full-stack engineer on Goal.ai, an AI-powered employee wellbeing challenges platform for modern teams.
   - name: TransformVXR
