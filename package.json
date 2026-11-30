@@ -1,5 +1,6 @@
 {
-  "name": "",
+  "name": "kiidbrian-site",
+  "private": true,
   "type": "module",
   "version": "0.0.1",
   "scripts": {
@@ -35,5 +36,6 @@
     "@iconify-json/tabler": "^1.1.116",
     "@iconify/json": "^2.2.225",
     "@iconify/react": "^5.0.1"
-  }
+  },
+  "packageManager": "yarn@4.18.1"
 }
