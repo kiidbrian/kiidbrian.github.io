@@ -1,5 +1,37 @@
 ---
 layout: ../layouts/Projects.astro
+consulting:
+  - name: Goal.ai
+    link: https://goal.ai
+    logo: /img/consulting/goal.png
+    plate: dark
+    role: Senior Software Engineer, Full-stack
+    engagement: Contract
+    dates: June 2026 – Present
+    location: United States
+    desc: Full-stack engineer on Goal.ai, an AI-powered employee wellbeing challenges platform for modern teams.
+  - name: TransformVXR
+    link: https://transformvxr.com
+    logo: /img/consulting/transform.webp
+    plate: dark
+    role: Lead Engineer
+    engagement: Contract
+    dates: Dec 2025 – Present
+    location: United States
+    desc: Lead engineer on TransformVXR, a US platform that measures and develops relationship intelligence and communication behaviours for organisations.
+  - name: CalBank
+    link: https://calbank.net
+    logo: /img/consulting/calbank.png
+    engagement: Consulting
+    desc: Building asset management software for CalBank.
+socialGood:
+  - name: Pacenta-Mate
+    link: https://admin.tsci.church
+    logo: /img/consulting/tsci.png
+    engagement: Social good
+    desc: Church management software for TSCI, covering a public website, attendance, membership, and giving.
+    secondaryLink: https://tsci.church
+    secondaryLabel: tsci.church
 projects:
   Web:
     - name: kiidbrian.github.io
