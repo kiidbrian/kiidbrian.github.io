@@ -1,16 +1,19 @@
 ---
 import {SITE} from "../config";
-import {type ProjectItem, Page} from "../types";
+import {type EngagementItem, type ProjectItem, Page} from "../types";
+import Engagement from "../components/Engagement";
 import Project from "../components/Project";
 import Layout from "./Layout.astro";
 
 export interface Props {
   frontmatter: {
     projects: Record<string, ProjectItem[]>;
+    consulting?: EngagementItem[];
+    socialGood?: EngagementItem[];
   };
 }
 
-const {projects} = Astro.props.frontmatter;
+const {projects, consulting = [], socialGood = []} = Astro.props.frontmatter;
 ---
 
 <Layout
@@ -25,10 +28,34 @@ const {projects} = Astro.props.frontmatter;
       <section id="projects" class="prose w-full mb-28 max-w-3xl prose-img:border-0">
         <h2 class="mt-5">Projects</h2>
         {
+          consulting.length > 0 && (
+            <div>
+              <h4>Consulting</h4>
+              <div class="not-prose grid grid-cols-1 gap-4 py-2 sm:grid-cols-2">
+                {consulting.map((item) => (
+                  <Engagement item={item} />
+                ))}
+              </div>
+            </div>
+          )
+        }
+        {
+          socialGood.length > 0 && (
+            <div>
+              <h4>Social good</h4>
+              <div class="not-prose grid grid-cols-1 gap-4 py-2 sm:grid-cols-2">
+                {socialGood.map((item) => (
+                  <Engagement item={item} />
+                ))}
+              </div>
+            </div>
+          )
+        }
+        {
           Object.keys(projects).map((key) => (
             <div>
               <h4>{key}</h4>
-              <div class="grid grid-cols-2 gap-4 py-2">
+              <div class="grid grid-cols-1 gap-4 py-2 sm:grid-cols-2">
                 {projects[key].map((project) => (
                   <Project project={project} />
                 ))}

@@ -34,6 +34,20 @@ export interface ProjectItem {
   repo?: string;
 }
 
+export interface EngagementItem {
+  name: string;
+  link: string;
+  logo: string;
+  plate?: "dark" | "light";
+  role?: string;
+  engagement?: string;
+  dates?: string;
+  location?: string;
+  desc: string;
+  secondaryLink?: string;
+  secondaryLabel?: string;
+}
+
 export interface PublicationItem {}
 
 export enum Page {
