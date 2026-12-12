@@ -24,6 +24,12 @@ consulting:
     logo: /img/consulting/calbank.png
     engagement: Consulting
     desc: Building asset management software for CalBank.
+  - name: Alpha TV
+    link: https://myalphatv.com/
+    logo: /img/consulting/alphatv.png
+    plate: dark
+    engagement: Consulting
+    desc: Faith-based streaming platform for gospel programs, Bible teaching, and family-friendly Christian television.
 socialGood:
   - name: Pacenta-Mate
     link: https://admin.tsci.church
@@ -67,18 +73,6 @@ projects:
         - i-logos-tailwindcss-icon
         - i-logos-vercel-icon
       repo: Renovamen/oh-my-cv
-    - name: myalphatv
-      link: https://myalphatv.com/
-      desc: The ultimate faith-based streaming platform
-      icon: i-ic:twotone-laptop-mac
-      tech:
-        - i-logos-nextjs-icon
-        - i-logos-typescript-icon
-        - i-logos-tailwindcss-icon
-        - i-logos-nuxt-icon
-        - i-logos-strapi-icon
-        - i-logos-aws-cloudformation
-      repo: kiidbrian/myalphatv
   Javascript Libraries:
     - name: kiidbrian/eslint-config
       link: https://www.npmjs.com/package/@kiid_brian/eslint-config
