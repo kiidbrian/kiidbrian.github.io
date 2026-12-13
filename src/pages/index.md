@@ -32,9 +32,6 @@ Highlights include:
 
 I'm always excited to collaborate on challenging projects, mentor emerging talent, or help organizations turn data into actionable impact.Let's build something meaningful — reach out if you're working on innovative tech in Africa, fintech, edtech, or scalable infrastructure!
 
-
-## I'm working. I'm consulting with Goal.ai.
-
 |                                                                                            |           |
 | ------------------------------------------------------------------------------------------ | --------- |
 | **Lead Engineer**, _[Flyritenow](https://www.flyritenow.com)_, London, UK                  | 2025-      |
