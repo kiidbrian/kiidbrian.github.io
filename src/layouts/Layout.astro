@@ -20,6 +20,8 @@ const {title, author, description, activePage} = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL("/img/og.jpg", Astro.site).href;
+const ogImageAlt =
+  "Brian Paintsil, software engineer and data scientist. See the work and get in touch.";
 const feedUrl = new URL("/rss.xml", Astro.site).href;
 const person = {
   "@context": "https://schema.org",
@@ -72,11 +74,12 @@ const person = {
       description={description}
       twitter={{
         card: "summary_large_image",
+        site: "@kiidbrian",
         creator: "@kiidbrian",
         title: title,
         description: description,
         image: ogImage,
-        imageAlt: "Brian Paintsil",
+        imageAlt: ogImageAlt,
       }}
       canonical={canonicalURL}
       openGraph={{
@@ -85,12 +88,15 @@ const person = {
           type: "website",
           image: ogImage,
         },
+        optional: {
+          siteName: SITE.title,
+        },
         image: {
           url: ogImage,
           type: "image/jpeg",
           width: 1200,
           height: 630,
-          alt: "Brian Paintsil",
+          alt: ogImageAlt,
         },
       }}
       extend={{

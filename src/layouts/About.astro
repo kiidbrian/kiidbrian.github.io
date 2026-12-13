@@ -17,10 +17,14 @@ export interface Props {
 }
 
 const {name, avatarFront} = Astro.props.frontmatter;
+const isHome = Astro.url.pathname === "/";
+const pageTitle = isHome
+  ? "Brian Paintsil — Software Engineer & Data Scientist"
+  : SITE.title;
 ---
 
 <Layout
-  title={SITE.title}
+  title={pageTitle}
   author=`${SITE.author}`
   description="Brian Paintsil is a software engineer and data scientist. He builds web and mobile systems, and he consults with Goal.ai."
   activePage={Page.About}
