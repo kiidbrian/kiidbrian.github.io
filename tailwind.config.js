@@ -58,10 +58,6 @@ export default {
         },
         transparent: "transparent",
       },
-      fontFamily: {
-        mono: ["IBM Plex Mono", "monospace"],
-      },
-
       typography: {
         DEFAULT: {
           css: {

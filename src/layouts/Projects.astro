@@ -26,11 +26,11 @@ const {projects, consulting = [], socialGood = []} = Astro.props.frontmatter;
     <div class="flex flex-col">
       <slot />
       <section id="projects" class="prose w-full mb-28 max-w-[52rem] prose-img:border-0">
-        <h2 class="mt-5">Projects</h2>
+        <h1 class="mt-5">Projects</h1>
         {
           consulting.length > 0 && (
             <div>
-              <h4>Consulting</h4>
+              <h2>Consulting</h2>
               <div class="not-prose grid grid-cols-1 gap-4 py-2 sm:grid-cols-2">
                 {consulting.map((item) => (
                   <Engagement item={item} />
@@ -42,7 +42,7 @@ const {projects, consulting = [], socialGood = []} = Astro.props.frontmatter;
         {
           socialGood.length > 0 && (
             <div>
-              <h4>Social good</h4>
+              <h2>Social good</h2>
               <div class="not-prose grid grid-cols-1 gap-4 py-2 sm:grid-cols-2">
                 {socialGood.map((item) => (
                   <Engagement item={item} />
@@ -54,7 +54,7 @@ const {projects, consulting = [], socialGood = []} = Astro.props.frontmatter;
         {
           Object.keys(projects).length > 0 && (
             <div>
-              <h4>Studio</h4>
+              <h2>Studio</h2>
               {Object.keys(projects).map((key) => (
                 <div>
                   <p class="not-prose mb-0 mt-4 text-xs uppercase tracking-wide text-skin-base/60">

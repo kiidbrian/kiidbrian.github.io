@@ -49,7 +49,7 @@
     }
 
     body {
-        @apply flex min-h-[100svh] flex-col bg-skin-fill font-mono text-skin-base selection:bg-skin-accent selection:bg-opacity-70 selection:text-skin-inverted;
+        @apply flex min-h-[100svh] flex-col bg-skin-fill font-sans text-skin-base selection:bg-skin-accent selection:bg-opacity-70 selection:text-skin-inverted;
     }
 
     section,
@@ -172,4 +172,28 @@
 
 .prose :where(a):hover {
     color: rgb(var(--color-accent));
+}
+
+@media (max-width: 639px) {
+    .prose table,
+    .prose tbody,
+    .prose tr,
+    .prose td {
+        display: block;
+        width: 100%;
+    }
+
+    .prose thead {
+        display: none;
+    }
+
+    .prose tr {
+        padding: 0.75rem 0;
+        border-bottom: 1px solid rgb(var(--color-border));
+    }
+
+    .prose td {
+        border: 0;
+        padding: 0.1rem 0;
+    }
 }
