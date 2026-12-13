@@ -6,12 +6,15 @@ import LinkButton from "../components/LinkButton.astro";
 import Hr from "../components/Hr.astro";
 import Socials from "../components/Socials.astro";
 // import getSortedPosts from "@utils/getSortedPosts";
-import {SOCIALS} from "../config";
+import {SITE, SOCIALS} from "../config";
 
 const socialCount = SOCIALS.filter((social: any) => social.active).length;
 ---
 
-<Layout title="Home">
+<Layout
+  title={`Layout test - ${SITE.title}`}
+  description="A layout test page on Brian Paintsil's site."
+>
   <Header />
   <main id="main-content">
     <section id="hero">

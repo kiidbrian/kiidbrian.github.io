@@ -1,0 +1,33 @@
+# Brian Paintsil
+
+> Brian Paintsil is a software engineer and data scientist. He builds web and mobile systems, and he consults with Goal.ai, TransformVXR, CalBank, and Alpha TV.
+
+He also goes by kiidbrian. His work covers fintech, payments, hospitality, education, and church software. The home page has his bio, employment history, and education. The projects page has the current client work and the smaller studio pieces.
+
+## Consulting
+
+- [Goal.ai](https://goal.ai): Senior software engineer, full-stack, on contract since June 2026. Goal.ai is an AI-powered employee wellbeing challenges platform for teams.
+- [TransformVXR](https://transformvxr.com): Lead engineer, on contract since December 2025. TransformVXR measures and develops relationship intelligence and communication behaviours for organisations.
+- [CalBank](https://calbank.net): Building asset management software for CalBank.
+- [Alpha TV](https://myalphatv.com/): Faith-based streaming platform for gospel programs, Bible teaching, and family-friendly Christian television.
+
+## Social good
+
+- [Pacenta-Mate](https://admin.tsci.church): Church management software for TSCI, covering a public website, attendance, membership, and giving. The public church site is [tsci.church](https://tsci.church).
+
+## Studio
+
+- [This portfolio](https://brianpaintsil.dev/): The site itself.
+- [flyritenow](https://flyritenow.com/): Fly now, pay later.
+- [victoriapaintsil](https://victoriapaintsil.com/): A blogging website.
+- [Nodok](https://play.google.com/store/apps/details?id=com.nodoklogistics.nodok&hl=en): Driver operations app.
+- [TYM](https://apps.apple.com/sk/app/tym-transform-your-ministry/id6477499216): A conference companion app.
+- [@kiid_brian/eslint-config](https://www.npmjs.com/package/@kiid_brian/eslint-config): ESLint config for TypeScript and JavaScript.
+- [eschatos](https://www.snapchat.com/unlock/?type=SNAPCODE&uuid=9e4f1bc9c1cb4757ace96d7731ad7631&metadata=01): A Snapchat lens for Eschatos church.
+- [TSCI lens](https://www.snapchat.com/lens/02df8f2a38f1415bb9752b25a5d57d26?type=SNAPCODE&metadata=01): A Snapchat lens for True Son Chapel.
+
+## Pages
+
+- [Home](https://brianpaintsil.dev/): Bio, industry experience, and education.
+- [Projects](https://brianpaintsil.dev/projects/): Consulting, social good, and studio work.
+- [Publications](https://brianpaintsil.dev/publications/): Writing, not filled in yet.

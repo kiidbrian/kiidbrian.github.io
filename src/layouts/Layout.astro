@@ -24,10 +24,15 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <SEO
       title={title}
       description={description}
-      twitter={{creator: "@kiidbrian"}}
+      twitter={{
+        creator: "@kiidbrian",
+        title: title,
+        description: description,
+      }}
       canonical={canonicalURL}
       openGraph={{
         basic: {
@@ -41,18 +46,32 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
         },
       }}
       extend={{
-        link: [{rel: "icon", href: "/favicon.ico"}],
+        link: [
+          {
+            rel: "icon",
+            href: "/favicon-192.png",
+            type: "image/png",
+            sizes: "192x192",
+          },
+          {
+            rel: "icon",
+            href: "/favicon.ico",
+            type: "image/x-icon",
+            sizes: "48x48 192x192",
+          },
+          {
+            rel: "apple-touch-icon",
+            href: "/apple-touch-icon.png",
+            type: "image/png",
+            sizes: "180x180",
+          },
+        ],
         meta: [
           {
             name: "twitter:image",
             content:
               "https://drive.google.com/file/d/1gYRqljHKi9MqU643nSDfqdqrdPHTOlNM/view?usp=drive_link",
           },
-          {
-            name: "twitter:title",
-            content: "Brian Paintsil <The Pragmatic Dev>",
-          },
-          {name: "twitter:description", content: "Turning ideas into reality"},
         ],
       }}
     />
