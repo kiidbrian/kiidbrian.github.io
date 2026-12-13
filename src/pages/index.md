@@ -2,12 +2,10 @@
 layout: ../layouts/About.astro
 name: Brian Paintsil
 subname: kiidbrian
-avatarFront: img/avatar.png
-avatarBack: img/avatar.png
+avatarFront: img/avatar-320.webp
+avatarBack: img/avatar-320.webp
 tltr: I build the web by day and eval models by night.
 socials:
-  - icon: i-academicons:cv
-    link: /files/cv/en.pdf
   - icon: "i-ion:mail-outline"
     link: "mailto:braendadev@gmail.com"
   - icon: i-eva:github-outline
@@ -19,9 +17,6 @@ socials:
   - icon: i-ic:twotone-catching-pokemon
     link: https://portfolio.brianpaintsil.dev
     name: Portfolio
-  - icon: i-mingcute:dashboard-4-line
-    link: https://dashboard.zxh.io
-    name: Dashboard
 ---
 
 ## Bio

@@ -10,7 +10,7 @@ import Layout from "./Layout.astro";
   description="Publications from Brian Paintsil. Writing will be listed here."
   activePage={Page.Publications}
 >
-  <main class="w-full">
+  <div class="w-full">
     <div class="flex flex-col">
       <slot />
       <section
@@ -20,5 +20,5 @@ import Layout from "./Layout.astro";
         <small>Coming soon!</small>
       </section>
     </div>
-  </main>
+  </div>
 </Layout>

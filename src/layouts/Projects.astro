@@ -22,7 +22,7 @@ const {projects, consulting = [], socialGood = []} = Astro.props.frontmatter;
   description="Client work for Goal.ai, TransformVXR, CalBank, and Alpha TV, plus studio products, an ESLint package, and experiments."
   activePage={Page.Projects}
 >
-  <main class="w-full">
+  <div class="w-full">
     <div class="flex flex-col">
       <slot />
       <section id="projects" class="prose w-full mb-28 max-w-[52rem] prose-img:border-0">
@@ -72,5 +72,5 @@ const {projects, consulting = [], socialGood = []} = Astro.props.frontmatter;
         }
       </section>
     </div>
-  </main>
+  </div>
 </Layout>

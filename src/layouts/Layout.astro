@@ -99,10 +99,12 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <ViewTransitions />
   </head>
   <body class="font-sans">
-    <main class={`flex flex-col min-h-full text-skin-base px-4 pt-24 pb-4 md:pb-6`}>
+    <div class="flex min-h-full flex-col px-4 pb-4 pt-24 text-skin-base md:pb-6">
       <Header activeNav={activePage} />
-      <slot />
+      <main id="main-content" tabindex="-1">
+        <slot />
+      </main>
       <Footer />
-    </main>
+    </div>
   </body>
 </html>
