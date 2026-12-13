@@ -6,6 +6,7 @@
 
     :root,
     html[data-theme="light"] {
+        color-scheme: light;
         --color-fill: 251, 254, 251;
         --color-text-base: 40, 39, 40;
         --color-accent: 0, 108, 172;
@@ -15,12 +16,14 @@
     }
 
     html[data-theme="dark"] {
+        color-scheme: dark;
         --color-fill: 33, 39, 55;
         --color-text-base: 234, 237, 243;
         --color-accent: 255, 107, 1;
         --color-card: 52, 63, 96;
-        --color-card-muted: 138, 51, 2;
-        --color-border: 171, 75, 8;
+        /* Lifted just enough to clear 3:1 against the dark fill. */
+        --color-card-muted: 184, 82, 16;
+        --color-border: 190, 90, 18;
     }
 
     #sun-svg,
@@ -31,6 +34,18 @@
     #moon-svg,
     html[data-theme="dark"] #sun-svg {
         display: block;
+    }
+
+    /* Auto is its own state so it is not mistaken for an explicit theme. */
+    html[data-theme-mode="auto"] #sun-svg,
+    html[data-theme-mode="auto"] #moon-svg {
+        display: block;
+        height: 1rem;
+        width: 1rem;
+    }
+
+    html {
+        background-color: rgb(var(--color-fill));
     }
 
     body {
@@ -109,6 +124,12 @@
         @apply bg-skin-card-muted;
     }
 
+    @media (prefers-reduced-motion: reduce) {
+        #theme-btn svg {
+            transition: none;
+        }
+    }
+
     code,
     blockquote {
         word-wrap: break-word;
@@ -127,4 +148,28 @@
     .focus-outline {
         @apply outline-2 outline-offset-1 outline-skin-fill focus-visible:no-underline focus-visible:outline-dashed;
     }
+}
+
+/* Unlayered so these win over the typography plugin's default gray palette. */
+.prose {
+    --tw-prose-body: rgb(var(--color-text-base));
+    --tw-prose-headings: rgb(var(--color-text-base));
+    --tw-prose-lead: rgb(var(--color-text-base));
+    --tw-prose-links: rgb(var(--color-text-base));
+    --tw-prose-bold: rgb(var(--color-text-base));
+    --tw-prose-counters: rgb(var(--color-accent));
+    --tw-prose-bullets: rgb(var(--color-accent));
+    --tw-prose-hr: rgb(var(--color-border));
+    --tw-prose-quotes: rgb(var(--color-text-base));
+    --tw-prose-quote-borders: rgb(var(--color-accent));
+    --tw-prose-captions: rgb(var(--color-text-base));
+    --tw-prose-code: rgb(var(--color-text-base));
+    --tw-prose-pre-code: rgb(var(--color-text-base));
+    --tw-prose-pre-bg: rgb(var(--color-card));
+    --tw-prose-th-borders: rgb(var(--color-border));
+    --tw-prose-td-borders: rgb(var(--color-border));
+}
+
+.prose :where(a):hover {
+    color: rgb(var(--color-accent));
 }
