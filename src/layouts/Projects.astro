@@ -19,7 +19,7 @@ const {projects, consulting = [], socialGood = []} = Astro.props.frontmatter;
 <Layout
   title={`Projects - ${SITE.title}`}
   author=`${SITE.author}`
-  description=`${SITE.desc}`
+  description="Client work for Goal.ai, TransformVXR, CalBank, and Alpha TV, plus studio products, an ESLint package, and experiments."
   activePage={Page.Projects}
 >
   <main class="w-full">
@@ -52,16 +52,23 @@ const {projects, consulting = [], socialGood = []} = Astro.props.frontmatter;
           )
         }
         {
-          Object.keys(projects).map((key) => (
+          Object.keys(projects).length > 0 && (
             <div>
-              <h4>{key}</h4>
-              <div class="grid grid-cols-1 gap-4 py-2 sm:grid-cols-2">
-                {projects[key].map((project) => (
-                  <Project project={project} />
-                ))}
-              </div>
+              <h4>Studio</h4>
+              {Object.keys(projects).map((key) => (
+                <div>
+                  <p class="not-prose mb-0 mt-4 text-xs uppercase tracking-wide text-skin-base/60">
+                    {key}
+                  </p>
+                  <div class="not-prose">
+                    {projects[key].map((project) => (
+                      <Project project={project} />
+                    ))}
+                  </div>
+                </div>
+              ))}
             </div>
-          ))
+          )
         }
       </section>
     </div>

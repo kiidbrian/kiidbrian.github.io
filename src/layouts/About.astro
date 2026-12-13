@@ -8,7 +8,7 @@ import frontImage from "../../public/img/avatar.png";
 export interface Props {
   frontmatter: {
     name: string;
-    title: string;
+    title?: string;
     description?: string;
     subname?: string;
     avatarFront?: string;
@@ -18,13 +18,13 @@ export interface Props {
   };
 }
 
-const {title, avatarFront} = Astro.props.frontmatter;
+const {name, avatarFront} = Astro.props.frontmatter;
 ---
 
 <Layout
-  title={`About - ${SITE.title}`}
+  title={SITE.title}
   author=`${SITE.author}`
-  description=`${SITE.desc}`
+  description="Brian Paintsil is a software engineer and data scientist. He builds web and mobile systems, and he consults with Goal.ai."
   activePage={Page.About}
 >
   <!-- <Breadcrumbs /> -->
@@ -38,7 +38,7 @@ const {title, avatarFront} = Astro.props.frontmatter;
             </div>
           )
         }
-        <h1 class="text-2xl tracking-wider sm:text-3xl">{title}</h1>
+        <h1 class="text-2xl tracking-wider sm:text-3xl">{name}</h1>
         <slot />
       </section>
     </div>

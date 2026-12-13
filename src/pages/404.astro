@@ -3,7 +3,10 @@ import {SITE} from "../config";
 import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout title={`404 Not Found - ${SITE.title}`}>
+<Layout
+  title={`Page not found - ${SITE.title}`}
+  description="That page is not on Brian Paintsil's site."
+>
   <div class="font-bold absolute h-fit inset-0 m-auto text-center">
     <!-- <p id="emoji" text="5xl"></p> -->
     <h1 text-2xl mt-5 mb-2>404 - How did we get here?</h1>

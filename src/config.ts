@@ -1,7 +1,7 @@
 import type { SocialObjects } from "./types";
 
 export const SITE = {
-  website: "https://kiidbrian.github.io",
+  website: "https://brianpaintsil.dev",
   title: "Brian Paintsil",
   desc: "Turning ideas into reality.",
   author: "Brian Paintsil",
