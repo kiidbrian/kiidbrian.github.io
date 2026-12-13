@@ -23,7 +23,7 @@
         --color-card: 52, 63, 96;
         /* Lifted just enough to clear 3:1 against the dark fill. */
         --color-card-muted: 184, 82, 16;
-        --color-border: 190, 90, 18;
+        --color-border: 72, 81, 104;
     }
 
     #sun-svg,
