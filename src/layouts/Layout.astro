@@ -45,10 +45,9 @@ const person = {
     <!-- Sets data-theme before CSS so the first paint matches the saved or system theme. -->
     <script is:inline>
       (function () {
-        var mode = "auto";
+        var stored = null;
         try {
-          var stored = localStorage.getItem("theme");
-          if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+          stored = localStorage.getItem("theme");
         } catch (e) {}
         var prefersDark = false;
         var reduceMotion = false;
@@ -56,10 +55,15 @@ const person = {
           prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
           reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         } catch (e) {}
-        var theme = mode === "light" || mode === "dark" ? mode : prefersDark ? "dark" : "light";
+        var theme = stored === "light" || stored === "dark" ? stored : prefersDark ? "dark" : "light";
+        if (stored === "auto") {
+          try {
+            localStorage.setItem("theme", theme);
+          } catch (e) {}
+        }
         var root = document.documentElement;
         root.setAttribute("data-theme", theme);
-        root.setAttribute("data-theme-mode", mode);
+        root.setAttribute("data-theme-mode", theme);
         if (reduceMotion) root.setAttribute("data-motion", "reduce");
       })();
     </script>

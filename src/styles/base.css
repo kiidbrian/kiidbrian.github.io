@@ -36,14 +36,6 @@
         display: block;
     }
 
-    /* Auto is its own state so it is not mistaken for an explicit theme. */
-    html[data-theme-mode="auto"] #sun-svg,
-    html[data-theme-mode="auto"] #moon-svg {
-        display: block;
-        height: 1rem;
-        width: 1rem;
-    }
-
     html {
         background-color: rgb(var(--color-fill));
     }
