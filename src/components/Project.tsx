@@ -14,9 +14,9 @@ const Project = ({ project }: ProjectProps) => {
       rel="noopener noreferrer"
       className="no-underline"
     >
-      <div className="flex-auto p-4 border border-[#e5e7eb] hover:bg-[#f3f4f6] hover:border-transparent">
+      <div className="flex-auto border border-skin-line p-4 transition-colors hover:border-skin-accent hover:bg-skin-card motion-reduce:transition-none">
         <div className="flex items-center flex-wrap">
-          <div className="whitespace-nowrap mr-3 text-lg font-extralight">{project.name}</div>
+          <div className="whitespace-nowrap mr-3 text-lg font-extralight text-skin-base">{project.name}</div>
           <div className="flex space-x-2">
             {project.tech &&
               project.tech.map((icon) => (
@@ -24,7 +24,7 @@ const Project = ({ project }: ProjectProps) => {
               ))}
           </div>
         </div>
-        <div className="text-sm text-c-lighter/30 text-lg-lighter">
+        <div className="text-sm text-skin-base/80">
           {project.desc}
         </div>
       </div>

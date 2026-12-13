@@ -24,6 +24,27 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Sets data-theme before CSS so the first paint matches the saved or system theme. -->
+    <script is:inline>
+      (function () {
+        var mode = "auto";
+        try {
+          var stored = localStorage.getItem("theme");
+          if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+        } catch (e) {}
+        var prefersDark = false;
+        var reduceMotion = false;
+        try {
+          prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        } catch (e) {}
+        var theme = mode === "light" || mode === "dark" ? mode : prefersDark ? "dark" : "light";
+        var root = document.documentElement;
+        root.setAttribute("data-theme", theme);
+        root.setAttribute("data-theme-mode", mode);
+        if (reduceMotion) root.setAttribute("data-motion", "reduce");
+      })();
+    </script>
     <SEO
       title={title}
       description={description}
@@ -59,7 +80,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <ViewTransitions />
   </head>
   <body class="font-sans">
-    <main class={`flex flex-col min-h-full text-c px-4 pt-24 pb-4 md:pb-6`}>
+    <main class={`flex flex-col min-h-full text-skin-base px-4 pt-24 pb-4 md:pb-6`}>
       <Header activeNav={activePage} />
       <slot />
       <Footer />

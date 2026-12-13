@@ -55,7 +55,7 @@ const {projects, consulting = [], socialGood = []} = Astro.props.frontmatter;
           Object.keys(projects).map((key) => (
             <div>
               <h4>{key}</h4>
-              <div class="grid grid-cols-1 gap-4 py-2 sm:grid-cols-2">
+              <div class="not-prose grid grid-cols-1 gap-4 py-2 sm:grid-cols-2">
                 {projects[key].map((project) => (
                   <Project project={project} />
                 ))}
